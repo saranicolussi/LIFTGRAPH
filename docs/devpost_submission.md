@@ -26,4 +26,5 @@ Real extracts instead of synthetic CSVs, the WebAssembly build for an in-browser
 **GitHub topics:** `relate`, `relate-neo4j-hackathon`.
 
 **Repo:** https://github.com/saranicolussi/LIFTGRAPH
-**Video:** <link YouTube>
+**Video:** https://youtu.be/iCc39OXkoic
+
