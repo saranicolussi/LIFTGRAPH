@@ -1,0 +1,16 @@
+fault_code,signal_id,mode_id,signal_description,mode_description,fault_description,component_code,system_code,module_address,module_name,severity,alarm_class,causes_shutdown
+2104-7,2104,7,Car door close cycle,Mechanical system not responding or out of adjustment,Car door not closed within monitored time,1101,11,1,Door operator,High,A,true
+3305-7,3305,7,Machine brake release,Mechanical system not responding or out of adjustment,Machine brake not releasing as commanded,1004,10,0,Main controller,High,A,true
+4201-0,4201,0,Drive inverter heatsink temperature,Data valid but above normal operating range - most severe level,Drive inverter heatsink temperature too high,1001,10,2,Drive inverter,High,A,true
+4105-0,4105,0,Traction motor winding temperature,Data valid but above normal operating range - most severe level,Traction motor winding temperature too high,1002,10,2,Drive inverter,High,A,true
+1520-2,1520,2,Car position reference,"Data erratic, intermittent or incorrect",Car stopping outside levelling zone,1401,14,0,Main controller,Medium,B,false
+3306-17,3306,17,Machine brake release time,Data valid but below normal operating range - least severe level,Brake release slower than expected,10043BM,10,0,Main controller,Medium,B,false
+2120-31,2120,31,Door reversal by light curtain,Condition exists,Door reopened by obstruction,11031LC,11,1,Door operator,Low,C,false
+4202-31,4202,31,Mains supply quality,Condition exists,Mains phase imbalance detected,1203,12,2,Drive inverter,Medium,B,false
+2111-2,2111,2,Light curtain beam status,"Data erratic, intermittent or incorrect",Light curtain signal erratic,11031LC,11,1,Door operator,Medium,B,false
+1610-18,1610,18,Emergency battery voltage,Data valid but below normal operating range - moderately severe level,Emergency battery voltage low,12031UP,12,0,Main controller,Low,C,false
+4110-0,4110,0,Controller cabinet temperature,Data valid but above normal operating range - most severe level,Controller cabinet temperature too high,1202,12,0,Main controller,High,A,true
+1305-1,1305,1,Safety circuit voltage,Data valid but below normal operating range - most severe level,Safety circuit voltage too low,13011SR,13,0,Main controller,High,A,true
+2130-7,2130,7,Landing door interlock,Mechanical system not responding or out of adjustment,Landing door interlock not engaging,11041LI,11,1,Door operator,Medium,A,true
+5201-2,5201,2,Car load weighing signal,"Data erratic, intermittent or incorrect",Load weighing signal erratic,14041LW,14,4,Car I/O board,Medium,B,false
+5310-3,5310,3,Car operating panel input,"Voltage above normal, or shorted to high source",Car panel button input stuck high,15011CP,15,4,Car I/O board,Medium,C,false

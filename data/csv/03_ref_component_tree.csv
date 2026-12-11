@@ -1,0 +1,58 @@
+component_code,component_name,component_level,parent_component_code
+10,Drive and traction machine,SYSTEM,
+1001,Drive control,SUBSYSTEM,10
+10011IV,Drive inverter,ASSEMBLY,1001
+10012TS,Inverter heatsink thermistor board,ASSEMBLY,1001
+1002,Traction machine,SUBSYSTEM,10
+10021TM,Traction motor,ASSEMBLY,1002
+10022MF,Motor cooling fan and thermal switch,ASSEMBLY,1002
+1004,Machine brake,SUBSYSTEM,10
+10041BA,Brake actuator,ASSEMBLY,1004
+10042BL,Brake linings,ASSEMBLY,1004
+10043BM,Brake monitoring switches,ASSEMBLY,1004
+1005,Drive cooling,SUBSYSTEM,10
+10051CF,Inverter cooling fan and filter,ASSEMBLY,1005
+11,Door system,SYSTEM,
+1101,Door control,SUBSYSTEM,11
+11011DO,Door operator controller,ASSEMBLY,1101
+1102,Car door mechanics,SUBSYSTEM,11
+11021DB,Door drive belt and pulleys,ASSEMBLY,1102
+11022HR,Car door hanger rollers,ASSEMBLY,1102
+1103,Door safety edge,SUBSYSTEM,11
+11031LC,Light curtain,ASSEMBLY,1103
+1104,Landing doors,SUBSYSTEM,11
+11041LI,Landing door interlock,ASSEMBLY,1104
+11042LR,Landing door hanger rollers,ASSEMBLY,1104
+11043DP,Door panels,ASSEMBLY,1104
+12,Controller and electronics,SYSTEM,
+1201,Main control,SUBSYSTEM,12
+12011MC,Main controller board,ASSEMBLY,1201
+1202,Controller cabinet,SUBSYSTEM,12
+12021CF,Cabinet cooling fan,ASSEMBLY,1202
+1203,Power supply,SUBSYSTEM,12
+12031UP,Emergency battery unit,ASSEMBLY,1203
+13,Safety system,SYSTEM,
+1301,Safety circuit,SUBSYSTEM,13
+13011SR,Safety relay,ASSEMBLY,1301
+1302,Overspeed protection,SUBSYSTEM,13
+13021OG,Overspeed governor,ASSEMBLY,1302
+14,Car and hoistway,SYSTEM,
+1401,Car positioning,SUBSYSTEM,14
+14011PS,Car position sensor,ASSEMBLY,1401
+14012PT,Position tape,ASSEMBLY,1401
+1402,Suspension,SUBSYSTEM,14
+14021HR,Hoist ropes,ASSEMBLY,1402
+1403,Guiding,SUBSYSTEM,14
+14031GS,Guide shoes,ASSEMBLY,1403
+1404,Load weighing,SUBSYSTEM,14
+14041LW,Load weighing device,ASSEMBLY,1404
+15,Signalling and fixtures,SYSTEM,
+1501,Car operating panel,SUBSYSTEM,15
+15011CP,Car operating panel button board,ASSEMBLY,1501
+1502,Landing fixtures,SUBSYSTEM,15
+15021HB,Hall call buttons,ASSEMBLY,1502
+16,Car comfort,SYSTEM,
+1601,Car lighting,SUBSYSTEM,16
+16011LP,Car LED lighting panel,ASSEMBLY,1601
+1602,Car ventilation,SUBSYSTEM,16
+16021VF,Car ventilation fan,ASSEMBLY,1602

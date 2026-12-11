@@ -1,0 +1,5 @@
+relate-db
+# optional: natural-language agent
+# anthropic
+# optional: interactive graph view in the notebook
+# neo4j-viz

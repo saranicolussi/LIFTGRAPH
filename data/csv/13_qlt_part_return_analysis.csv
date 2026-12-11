@@ -1,0 +1,338 @@
+analysis_id,ticket_number,part_number,received_date,analysis_date,verdict,finding
+QA000001,770000000050,61836550,2023-02-05,2023-02-20,FAULTY,"Internal failure confirmed, root cause wear."
+QA000002,770000000090,85728723,2023-02-05,2023-03-02,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000003,770000000106,73620776,2023-02-07,2023-03-08,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000004,770000000211,50892241,2023-02-23,2023-03-13,FAULTY,Defect confirmed on bench test.
+QA000005,770000000357,84357148,2023-03-14,2023-03-20,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000006,770000000325,84357148,2023-03-21,2023-03-29,FAULTY,Defect confirmed on bench test.
+QA000007,770000000295,73620776,2023-03-15,2023-04-08,FAULTY,"Internal failure confirmed, root cause wear."
+QA000008,770000000427,55937210,2023-04-01,2023-04-23,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000009,770000000740,84357148,2023-05-17,2023-05-29,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000010,770000000589,84357148,2023-05-18,2023-06-04,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000011,770000000539,84357148,2023-05-18,2023-06-16,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000012,770000000696,85728723,2023-05-26,2023-06-20,FAULTY,"Internal failure confirmed, root cause wear."
+QA000013,770000000877,61408151,2023-06-06,2023-06-24,FAULTY,Defect confirmed on bench test.
+QA000014,770000001001,53087647,2023-06-13,2023-06-28,FAULTY,"Internal failure confirmed, root cause wear."
+QA000015,770000000780,66435350,2023-06-05,2023-06-30,FAULTY,"Internal failure confirmed, root cause wear."
+QA000016,770000001070,61408151,2023-06-13,2023-07-04,FAULTY,Defect confirmed on bench test.
+QA000017,770000001136,50240447,2023-06-21,2023-07-06,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000018,770000001152,49516291,2023-06-21,2023-07-08,FAULTY,Defect confirmed on bench test.
+QA000019,770000001013,55937210,2023-06-14,2023-07-11,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000020,770000001199,61408151,2023-06-25,2023-07-11,FAULTY,Defect confirmed on bench test.
+QA000021,770000000909,66435350,2023-06-15,2023-07-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000022,770000001339,61408151,2023-06-30,2023-07-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000023,770000001292,89106330,2023-07-07,2023-07-25,FAULTY,"Internal failure confirmed, root cause wear."
+QA000024,770000001375,75127945,2023-07-11,2023-07-26,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000025,770000001774,81053435,2023-07-31,2023-08-05,FAULTY,Defect confirmed on bench test.
+QA000026,770000001700,50966838,2023-07-31,2023-08-12,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000027,770000001539,55937210,2023-07-25,2023-08-16,FAULTY,"Internal failure confirmed, root cause wear."
+QA000028,770000001787,55937210,2023-08-22,2023-08-31,FAULTY,Defect confirmed on bench test.
+QA000029,770000001761,76101469,2023-08-12,2023-09-01,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000030,770000001901,73620776,2023-08-19,2023-09-13,FAULTY,"Internal failure confirmed, root cause wear."
+QA000031,770000001942,61408151,2023-08-29,2023-09-13,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000032,770000001851,55937210,2023-08-22,2023-09-18,FAULTY,Defect confirmed on bench test.
+QA000033,770000002009,50240447,2023-09-02,2023-09-18,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000034,770000001985,50126110R,2023-09-12,2023-09-23,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000035,770000002187,73496156,2023-09-23,2023-09-28,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000036,770000002122,61836550,2023-09-17,2023-10-05,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000037,770000002178,50240447,2023-09-17,2023-10-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000038,770000002220,50126110,2023-09-27,2023-10-09,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000039,770000002036,82962432,2023-09-12,2023-10-11,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000040,770000002511,61836550,2023-10-06,2023-10-26,FAULTY,Defect confirmed on bench test.
+QA000041,770000002823,89106330,2023-10-19,2023-10-31,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000042,770000002694,89106330,2023-10-22,2023-11-06,FAULTY,"Internal failure confirmed, root cause wear."
+QA000043,770000002858,50240447,2023-10-22,2023-11-09,FAULTY,"Internal failure confirmed, root cause wear."
+QA000044,770000002769,82962432,2023-11-01,2023-11-19,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000045,770000002866,50892241,2023-11-06,2023-11-22,FAULTY,Defect confirmed on bench test.
+QA000046,770000002960,66435350,2023-11-14,2023-11-29,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000047,770000003152,61836550,2023-11-17,2023-12-07,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000048,770000003217,50966838,2023-11-27,2023-12-07,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000049,770000003169,84357148,2023-11-14,2023-12-10,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000050,770000003318,66435350,2023-11-19,2023-12-10,FAULTY,"Internal failure confirmed, root cause wear."
+QA000051,770000003431,61836550,2023-12-05,2023-12-19,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000052,770000003479,55937210,2023-12-17,2023-12-31,FAULTY,Defect confirmed on bench test.
+QA000053,770000003671,61408151,2023-12-29,2024-01-03,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000054,770000003816,81053435,2023-12-27,2024-01-05,FAULTY,"Internal failure confirmed, root cause wear."
+QA000055,770000003716,86124259,2023-12-25,2024-01-10,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000056,770000003534,73620776,2023-12-31,2024-01-14,FAULTY,Defect confirmed on bench test.
+QA000057,770000003764,73620776,2024-01-03,2024-01-14,FAULTY,Defect confirmed on bench test.
+QA000058,770000003593,61408151,2024-01-04,2024-01-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000059,770000003745,89106330,2023-12-30,2024-01-28,FAULTY,"Internal failure confirmed, root cause wear."
+QA000060,770000003603,55937210,2023-12-31,2024-01-30,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000061,770000004033,53087647,2024-01-26,2024-02-07,FAULTY,"Internal failure confirmed, root cause wear."
+QA000062,770000003781,49516291,2024-01-10,2024-02-09,FAULTY,"Internal failure confirmed, root cause wear."
+QA000063,770000003890,81053435,2024-01-12,2024-02-09,FAULTY,"Internal failure confirmed, root cause wear."
+QA000064,770000003959,61408151,2024-01-21,2024-02-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000065,770000004007,55937210,2024-01-31,2024-02-25,FAULTY,"Internal failure confirmed, root cause wear."
+QA000066,770000004200,89106330,2024-02-17,2024-02-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000067,770000004310,49516291,2024-02-27,2024-03-10,FAULTY,Defect confirmed on bench test.
+QA000068,770000004365,50892241,2024-03-07,2024-03-18,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000069,770000004409,73496156,2024-03-13,2024-03-23,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000070,770000004540,66435350,2024-03-21,2024-04-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000071,770000004430,81053435,2024-03-10,2024-04-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000072,770000004582,61408151,2024-04-06,2024-04-17,FAULTY,"Internal failure confirmed, root cause wear."
+QA000073,770000004624,84357148,2024-03-29,2024-04-19,FAULTY,Defect confirmed on bench test.
+QA000074,770000004488,75127945R,2024-03-30,2024-04-23,FAULTY,Defect confirmed on bench test.
+QA000075,770000004854,50240447,2024-04-21,2024-05-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000076,770000004990,73496156R,2024-04-26,2024-05-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000077,770000004799,50240447,2024-04-25,2024-05-12,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000078,770000004753,73496156,2024-04-26,2024-05-14,FAULTY,"Internal failure confirmed, root cause wear."
+QA000079,770000004945,76101469,2024-04-20,2024-05-15,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000080,770000005092,85728723,2024-05-13,2024-05-22,FAULTY,Defect confirmed on bench test.
+QA000081,770000005186,61836550,2024-05-25,2024-06-04,FAULTY,Defect confirmed on bench test.
+QA000082,770000005119,82962432,2024-05-14,2024-06-13,FAULTY,"Internal failure confirmed, root cause wear."
+QA000083,770000005416,61836550,2024-06-09,2024-06-14,FAULTY,"Internal failure confirmed, root cause wear."
+QA000084,770000005352,50966838,2024-05-27,2024-06-18,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000085,770000005257,85728723,2024-05-26,2024-06-25,FAULTY,"Internal failure confirmed, root cause wear."
+QA000086,770000005282,61408151,2024-05-29,2024-06-27,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000087,770000005559,49516291,2024-06-13,2024-06-28,FAULTY,"Internal failure confirmed, root cause wear."
+QA000088,770000005462,82962432,2024-06-19,2024-07-05,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000089,770000005651,73496156R,2024-06-22,2024-07-05,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000090,770000005601,55937210,2024-06-16,2024-07-11,FAULTY,Defect confirmed on bench test.
+QA000091,770000005705,49516291,2024-06-22,2024-07-15,FAULTY,"Internal failure confirmed, root cause wear."
+QA000092,770000005742,50327882,2024-07-04,2024-07-18,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000093,770000005787,75127945,2024-06-26,2024-07-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000094,770000006138,85728723,2024-07-19,2024-07-27,FAULTY,"Internal failure confirmed, root cause wear."
+QA000095,770000005998,50892241,2024-07-13,2024-07-31,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000096,770000006012,82962432,2024-07-19,2024-08-01,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000097,770000006259,84357148,2024-08-03,2024-08-08,FAULTY,Defect confirmed on bench test.
+QA000098,770000006196,73620776,2024-07-30,2024-08-14,FAULTY,Defect confirmed on bench test.
+QA000099,770000006235,50240447,2024-07-28,2024-08-17,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000100,770000006558,50240447,2024-08-10,2024-08-17,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000101,770000006151,73620776,2024-07-25,2024-08-19,FAULTY,"Internal failure confirmed, root cause wear."
+QA000102,770000006363,84357148,2024-08-04,2024-08-27,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000103,770000006379,55308208,2024-08-02,2024-08-29,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000104,770000006510,85728723,2024-08-05,2024-09-02,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000105,770000006797,50327882,2024-08-24,2024-09-02,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000106,770000006629,50966838,2024-08-18,2024-09-04,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000107,770000006439,55937210,2024-08-07,2024-09-05,FAULTY,Defect confirmed on bench test.
+QA000108,770000006865,76101469,2024-08-24,2024-09-12,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000109,770000006397,49516291,2024-08-15,2024-09-14,FAULTY,Defect confirmed on bench test.
+QA000110,770000006709,75127945,2024-08-20,2024-09-19,FAULTY,Defect confirmed on bench test.
+QA000111,770000006921,61836550,2024-09-14,2024-09-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000112,770000007096,61836550,2024-09-14,2024-09-25,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000113,770000007015,85728723,2024-09-13,2024-09-27,FAULTY,"Internal failure confirmed, root cause wear."
+QA000114,770000007059,55308208,2024-09-12,2024-09-28,FAULTY,"Internal failure confirmed, root cause wear."
+QA000115,770000007533,84357148,2024-10-06,2024-10-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000116,770000006989,89106330,2024-09-14,2024-10-12,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000117,770000007319,53087647,2024-10-01,2024-10-13,FAULTY,Defect confirmed on bench test.
+QA000118,770000007282,84357148,2024-09-27,2024-10-16,FAULTY,Defect confirmed on bench test.
+QA000119,770000007179,49516291,2024-09-29,2024-10-22,FAULTY,"Internal failure confirmed, root cause wear."
+QA000120,770000007442,61836550,2024-10-02,2024-10-24,FAULTY,"Internal failure confirmed, root cause wear."
+QA000121,770000007520,82962432,2024-10-15,2024-10-25,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000122,770000007400,85728723,2024-10-04,2024-10-31,FAULTY,Defect confirmed on bench test.
+QA000123,770000007463,53087647,2024-10-14,2024-11-04,FAULTY,Defect confirmed on bench test.
+QA000124,770000007565,66435350,2024-10-09,2024-11-04,FAULTY,Defect confirmed on bench test.
+QA000125,770000007757,86124259,2024-10-27,2024-11-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000126,770000007672,50327882,2024-11-04,2024-11-28,FAULTY,"Internal failure confirmed, root cause wear."
+QA000127,770000007967,61836550,2024-11-03,2024-11-29,FAULTY,"Internal failure confirmed, root cause wear."
+QA000128,770000007977,50327882,2024-11-13,2024-12-02,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000129,770000008014,55937210,2024-11-15,2024-12-05,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000130,770000008033,75127945,2024-11-15,2024-12-14,FAULTY,Defect confirmed on bench test.
+QA000131,770000008352,84357148,2024-12-08,2024-12-20,FAULTY,Defect confirmed on bench test.
+QA000132,770000008223,50327882,2024-11-30,2024-12-21,FAULTY,Defect confirmed on bench test.
+QA000133,770000008393,84357148,2024-12-11,2024-12-24,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000134,770000008675,50892241,2024-12-19,2024-12-26,FAULTY,Defect confirmed on bench test.
+QA000135,770000008420,66435350,2024-12-10,2024-12-27,FAULTY,Defect confirmed on bench test.
+QA000136,770000008475,86124259,2024-12-04,2024-12-27,FAULTY,"Internal failure confirmed, root cause wear."
+QA000137,770000008602,73620776,2024-12-12,2024-12-29,FAULTY,Defect confirmed on bench test.
+QA000138,770000008431,75127945R,2024-12-10,2024-12-31,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000139,770000008309,84357148,2024-12-03,2025-01-01,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000140,770000008696,73620776,2024-12-29,2025-01-05,FAULTY,"Internal failure confirmed, root cause wear."
+QA000141,770000008732,55937210,2024-12-19,2025-01-17,FAULTY,"Internal failure confirmed, root cause wear."
+QA000142,770000009246,55937210,2025-01-14,2025-01-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000143,770000009511,86124259,2025-01-22,2025-01-30,FAULTY,"Internal failure confirmed, root cause wear."
+QA000144,770000009084,89106330,2025-01-08,2025-02-07,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000145,770000009345,73620776,2025-01-18,2025-02-07,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000146,770000009136,82962432,2025-01-14,2025-02-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000147,770000009276,49516291,2025-01-15,2025-02-11,FAULTY,Defect confirmed on bench test.
+QA000148,770000009702,50327882,2025-02-12,2025-02-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000149,770000009573,84357148,2025-02-01,2025-02-27,FAULTY,"Internal failure confirmed, root cause wear."
+QA000150,770000009466,75127945,2025-01-31,2025-03-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000151,770000009866,50966838,2025-03-01,2025-03-07,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000152,770000009749,84357148,2025-02-20,2025-03-11,FAULTY,Defect confirmed on bench test.
+QA000153,770000009691,86124259,2025-02-14,2025-03-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000154,770000009681,55937210,2025-02-21,2025-03-21,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000155,770000009833,55937210,2025-02-26,2025-03-21,FAULTY,Defect confirmed on bench test.
+QA000156,770000009959,61408151,2025-02-27,2025-03-23,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000157,770000010329,50892241,2025-03-18,2025-03-28,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000158,770000010345,73496156,2025-03-19,2025-03-30,FAULTY,Defect confirmed on bench test.
+QA000159,770000009978,85728723,2025-03-09,2025-04-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000160,770000009999,82962432,2025-03-15,2025-04-06,FAULTY,"Internal failure confirmed, root cause wear."
+QA000161,770000010604,73496156R,2025-04-08,2025-04-14,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000162,770000010649,84357148,2025-03-30,2025-04-14,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000163,770000010729,85728723,2025-04-09,2025-04-19,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000164,770000010778,84357148,2025-04-05,2025-04-20,FAULTY,Defect confirmed on bench test.
+QA000165,770000010821,61836550,2025-04-10,2025-04-20,FAULTY,"Internal failure confirmed, root cause wear."
+QA000166,770000010875,81053435,2025-04-11,2025-04-20,FAULTY,Defect confirmed on bench test.
+QA000167,770000010476,73620776,2025-03-30,2025-04-22,FAULTY,Defect confirmed on bench test.
+QA000168,770000010658,53087647,2025-04-06,2025-04-28,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000169,770000010901,61408151,2025-04-03,2025-05-02,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000170,770000010997,86124259,2025-04-24,2025-05-05,FAULTY,Defect confirmed on bench test.
+QA000171,770000010961,50240447,2025-04-20,2025-05-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000172,770000011280,73496156R,2025-05-15,2025-05-20,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000173,770000011035,61836550,2025-04-21,2025-05-21,FAULTY,Defect confirmed on bench test.
+QA000174,770000011425,49516291,2025-05-05,2025-06-04,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000175,770000011125,85728723,2025-05-08,2025-06-06,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000176,770000011179,73620776,2025-05-12,2025-06-09,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000177,770000011601,49516291,2025-05-27,2025-06-09,FAULTY,"Internal failure confirmed, root cause wear."
+QA000178,770000011507,84357148,2025-05-17,2025-06-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000179,770000011577,50327882,2025-06-05,2025-06-22,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000180,770000011520,61408151,2025-05-26,2025-06-23,FAULTY,"Internal failure confirmed, root cause wear."
+QA000181,770000011742,53087647,2025-06-19,2025-06-26,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000182,770000011717,50892241,2025-06-18,2025-06-29,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000183,770000011695,82962432,2025-06-23,2025-07-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000184,770000011779,61836550,2025-06-30,2025-07-19,FAULTY,Defect confirmed on bench test.
+QA000185,770000011802,75127945R,2025-06-25,2025-07-23,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000186,770000012073,50240447,2025-07-15,2025-07-24,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000187,770000011961,61408151,2025-07-11,2025-07-25,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000188,770000012255,50240447,2025-07-18,2025-08-02,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000189,770000012577,82962432,2025-07-30,2025-08-08,FAULTY,Defect confirmed on bench test.
+QA000190,770000012129,53087647,2025-07-12,2025-08-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000191,770000012455,50966838,2025-07-22,2025-08-10,FAULTY,Defect confirmed on bench test.
+QA000192,770000012490,50327882,2025-08-01,2025-08-10,FAULTY,"Internal failure confirmed, root cause wear."
+QA000193,770000012613,50327882,2025-08-09,2025-08-16,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000194,770000012768,50126110,2025-08-11,2025-08-16,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000195,770000012430,66435350,2025-08-03,2025-08-19,FAULTY,Defect confirmed on bench test.
+QA000196,770000012908,85728723,2025-08-18,2025-08-29,FAULTY,"Internal failure confirmed, root cause wear."
+QA000197,770000012957,85728723,2025-08-22,2025-08-31,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000198,770000012520,61408151,2025-08-14,2025-09-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000199,770000012854,49516291,2025-08-20,2025-09-04,FAULTY,"Internal failure confirmed, root cause wear."
+QA000200,770000012719,85728723,2025-08-10,2025-09-05,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000201,770000012804,50892241,2025-08-19,2025-09-08,FAULTY,"Internal failure confirmed, root cause wear."
+QA000202,770000012647,84357148,2025-08-18,2025-09-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000203,770000012671,73496156,2025-08-22,2025-09-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000204,770000012584,50327882,2025-08-21,2025-09-18,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000205,770000013078,89106330,2025-08-25,2025-09-21,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000206,770000013108,84357148,2025-09-05,2025-09-24,FAULTY,"Internal failure confirmed, root cause wear."
+QA000207,770000013030,84357148,2025-08-31,2025-09-28,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000208,770000013120,50892241,2025-09-16,2025-09-28,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000209,770000013564,73620776,2025-09-21,2025-09-29,FAULTY,"Internal failure confirmed, root cause wear."
+QA000210,770000013096,73620776,2025-09-07,2025-10-02,FAULTY,Defect confirmed on bench test.
+QA000211,770000013572,55937210,2025-09-25,2025-10-04,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000212,770000013308,55937210,2025-09-18,2025-10-10,FAULTY,"Internal failure confirmed, root cause wear."
+QA000213,770000013161,75127945,2025-09-23,2025-10-12,FAULTY,Defect confirmed on bench test.
+QA000214,770000013524,73620776,2025-10-04,2025-10-12,FAULTY,Defect confirmed on bench test.
+QA000215,770000013720,61408151,2025-10-09,2025-10-17,FAULTY,Defect confirmed on bench test.
+QA000216,770000013546,55308208,2025-09-22,2025-10-18,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000217,770000013826,85728723,2025-10-08,2025-10-22,FAULTY,"Internal failure confirmed, root cause wear."
+QA000218,770000013923,84357148,2025-10-14,2025-10-22,FAULTY,"Internal failure confirmed, root cause wear."
+QA000219,770000013749,81053435,2025-10-03,2025-10-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000220,770000013385,50892241,2025-09-27,2025-10-27,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000221,770000014054,50327882,2025-10-24,2025-10-30,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000222,770000014181,50966838R,2025-10-24,2025-10-30,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000223,770000013681,66435350,2025-10-11,2025-11-10,FAULTY,Defect confirmed on bench test.
+QA000224,770000014338,50327882,2025-10-28,2025-11-22,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000225,770000014405,50892241,2025-11-06,2025-11-26,FAULTY,Defect confirmed on bench test.
+QA000226,770000014156,61408151,2025-11-03,2025-11-30,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000227,770000014436,61836550,2025-11-14,2025-11-30,FAULTY,Defect confirmed on bench test.
+QA000228,770000014739,81053435,2025-11-24,2025-12-05,FAULTY,Defect confirmed on bench test.
+QA000229,770000014775,53087647,2025-11-28,2025-12-12,FAULTY,Defect confirmed on bench test.
+QA000230,770000014972,49516291,2025-12-07,2025-12-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000231,770000014709,55937210,2025-12-06,2025-12-20,FAULTY,Defect confirmed on bench test.
+QA000232,770000014658,66435350,2025-12-03,2025-12-22,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000233,770000014499,84357148,2025-11-27,2025-12-23,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000234,770000015306,61836550,2025-12-17,2025-12-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000235,770000015102,53087647,2025-12-08,2025-12-27,FAULTY,"Internal failure confirmed, root cause wear."
+QA000236,770000015189,49516291,2025-12-19,2026-01-01,FAULTY,"Internal failure confirmed, root cause wear."
+QA000237,770000015471,66435350,2025-12-20,2026-01-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000238,770000015351,50327882,2025-12-29,2026-01-10,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000239,770000015461,89106330,2025-12-30,2026-01-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000240,770000015525,55937210,2026-01-01,2026-01-20,FAULTY,"Internal failure confirmed, root cause wear."
+QA000241,770000016003,53087647,2026-01-08,2026-01-20,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000242,770000016010,50892241,2026-01-10,2026-01-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000243,770000016154,55937210,2026-01-14,2026-01-26,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000244,770000016137,50966838,2026-01-11,2026-01-31,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000245,770000016352,84357148,2026-01-23,2026-01-31,FAULTY,"Internal failure confirmed, root cause wear."
+QA000246,770000015960,84357148,2026-01-11,2026-02-02,FAULTY,"Internal failure confirmed, root cause wear."
+QA000247,770000016555,84357148,2026-01-29,2026-02-03,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000248,770000015970,86124259,2026-01-14,2026-02-04,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000249,770000016478,50327882,2026-01-24,2026-02-10,FAULTY,"Internal failure confirmed, root cause wear."
+QA000250,770000016630,49516291,2026-02-01,2026-02-16,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000251,770000016379,66435350,2026-01-21,2026-02-19,FAULTY,"Internal failure confirmed, root cause wear."
+QA000252,770000016622,66435350,2026-01-23,2026-02-21,FAULTY,"Internal failure confirmed, root cause wear."
+QA000253,770000016831,61836550,2026-02-05,2026-02-21,FAULTY,Defect confirmed on bench test.
+QA000254,770000017091,84357148,2026-02-22,2026-02-27,FAULTY,Defect confirmed on bench test.
+QA000255,770000016639,61408151,2026-02-11,2026-03-01,FAULTY,"Internal failure confirmed, root cause wear."
+QA000256,770000016860,82962432,2026-02-16,2026-03-01,FAULTY,Defect confirmed on bench test.
+QA000257,770000016915,50327882,2026-02-17,2026-03-02,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000258,770000016908,61408151,2026-02-12,2026-03-04,FAULTY,Defect confirmed on bench test.
+QA000259,770000017053,50327882,2026-02-21,2026-03-16,FAULTY,Defect confirmed on bench test.
+QA000260,770000017292,53087647,2026-03-02,2026-03-17,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000261,770000017165,50240447,2026-02-28,2026-03-18,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000262,770000017108,81053435,2026-02-23,2026-03-24,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000263,770000017522,81053435,2026-03-11,2026-03-27,FAULTY,Defect confirmed on bench test.
+QA000264,770000017935,86124259,2026-03-25,2026-04-05,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000265,770000017825,84357148,2026-03-29,2026-04-06,FAULTY,Defect confirmed on bench test.
+QA000266,770000017640,55937210,2026-03-19,2026-04-12,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000267,770000017671,50240447,2026-03-17,2026-04-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000268,770000017507,61408151,2026-03-16,2026-04-15,FAULTY,Defect confirmed on bench test.
+QA000269,770000018001,75127945,2026-04-06,2026-04-19,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000270,770000018229,61836550,2026-04-12,2026-04-25,FAULTY,"Internal failure confirmed, root cause wear."
+QA000271,770000018178,66435350,2026-04-22,2026-04-30,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000272,770000017722,84357148,2026-04-03,2026-05-01,FAULTY,"Internal failure confirmed, root cause wear."
+QA000273,770000017971,55937210,2026-04-03,2026-05-03,FAULTY,Defect confirmed on bench test.
+QA000274,770000018158,61836550,2026-04-04,2026-05-04,FAULTY,Defect confirmed on bench test.
+QA000275,770000018437,75127945,2026-05-02,2026-05-08,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000276,770000017790,50966838R,2026-04-12,2026-05-09,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000277,770000018466,66435350,2026-05-03,2026-05-20,FAULTY,"Internal failure confirmed, root cause wear."
+QA000278,770000018786,85728723,2026-05-15,2026-05-21,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000279,770000018646,50327882,2026-05-08,2026-05-24,FAULTY,"Internal failure confirmed, root cause wear."
+QA000280,770000018504,50126110,2026-05-13,2026-05-25,FAULTY,"Internal failure confirmed, root cause wear."
+QA000281,770000018455,50327882,2026-05-07,2026-06-04,FAULTY,Defect confirmed on bench test.
+QA000282,770000018519,89106330,2026-05-06,2026-06-04,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000283,770000018728,75127945,2026-05-16,2026-06-04,FAULTY,Defect confirmed on bench test.
+QA000284,770000019009,75127945R,2026-05-26,2026-06-04,FAULTY,Defect confirmed on bench test.
+QA000285,770000018678,53087647,2026-05-17,2026-06-05,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000286,770000018694,61408151,2026-05-10,2026-06-06,FAULTY,"Internal failure confirmed, root cause wear."
+QA000287,770000019057,85728723,2026-05-25,2026-06-06,FAULTY,Defect confirmed on bench test.
+QA000288,770000019260,84357148,2026-06-01,2026-06-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000289,770000019339,53087647,2026-06-02,2026-06-12,FAULTY,"Internal failure confirmed, root cause wear."
+QA000290,770000018969,55937210,2026-05-27,2026-06-13,FAULTY,Defect confirmed on bench test.
+QA000291,770000019359,61836550,2026-06-06,2026-06-13,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000292,770000018595,61408151,2026-05-18,2026-06-14,FAULTY,"Internal failure confirmed, root cause wear."
+QA000293,770000018912,85728723,2026-05-22,2026-06-17,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000294,770000018922,89106330,2026-06-03,2026-06-21,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000295,770000018810,61408151,2026-06-01,2026-06-24,FAULTY,Defect confirmed on bench test.
+QA000296,770000019215,49516291,2026-06-10,2026-06-24,FAULTY,"Internal failure confirmed, root cause wear."
+QA000297,770000019329,49516291,2026-06-12,2026-06-24,FAULTY,"Internal failure confirmed, root cause wear."
+QA000298,770000019417,50892241,2026-06-21,2026-06-26,FAULTY,"Internal failure confirmed, root cause wear."
+QA000299,770000019370,50892241,2026-06-17,2026-06-30,FAULTY,"Internal failure confirmed, root cause wear."
+QA000300,770000019536,84357148,2026-06-19,2026-07-01,FAULTY,Defect confirmed on bench test.
+QA000301,770000019575,66435350,2026-06-28,2026-07-07,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000302,770000019729,75127945,2026-07-01,2026-07-09,FAULTY,Defect confirmed on bench test.
+QA000303,770000019600,61408151,2026-06-21,2026-07-19,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000304,770000019653,86124259,2026-06-23,2026-07-22,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000305,770000019832,73496156,2026-07-18,2026-07-24,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000306,770000019797,76101469,2026-07-10,2026-08-03,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000307,770000019871,66435350,2026-07-23,2026-08-07,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000308,770000019925,73496156R,2026-07-09,2026-08-08,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000309,770000020061,85728723,2026-07-30,2026-08-16,FAULTY,Defect confirmed on bench test.
+QA000310,770000020408,61408151,2026-08-10,2026-08-18,FAULTY,"Internal failure confirmed, root cause wear."
+QA000311,770000020112,75127945R,2026-07-22,2026-08-21,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000312,770000020184,66435350,2026-08-01,2026-08-29,FAULTY,Defect confirmed on bench test.
+QA000313,770000020461,55937210,2026-08-28,2026-09-03,FAULTY,Defect confirmed on bench test.
+QA000314,770000020326,75127945,2026-08-12,2026-09-07,FAULTY,Defect confirmed on bench test.
+QA000315,770000020584,55937210,2026-08-31,2026-09-08,FAULTY,"Internal failure confirmed, root cause wear."
+QA000316,770000020555,84357148,2026-08-31,2026-09-11,FAULTY,Defect confirmed on bench test.
+QA000317,770000020680,55937210,2026-08-29,2026-09-11,FAULTY,"Internal failure confirmed, root cause wear."
+QA000318,770000020519,81053435,2026-08-30,2026-09-18,FAULTY,Defect confirmed on bench test.
+QA000319,770000020730,84357148,2026-09-20,2026-09-30,FAULTY,"Internal failure confirmed, root cause wear."
+QA000320,770000020937,55937210,2026-09-22,2026-10-01,FAULTY,"Internal failure confirmed, root cause wear."
+QA000321,770000020831,84357148,2026-09-17,2026-10-05,FAULTY,Defect confirmed on bench test.
+QA000322,770000021008,61408151,2026-09-25,2026-10-08,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000323,770000020955,61836550,2026-09-30,2026-10-12,FAULTY,Defect confirmed on bench test.
+QA000324,770000021048,61408151,2026-10-04,2026-10-13,FAULTY,Defect confirmed on bench test.
+QA000325,770000021069,84357148,2026-10-02,2026-10-14,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000326,770000021245,85728723,2026-10-13,2026-10-21,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000327,770000020912,50327882,2026-09-28,2026-10-25,FAULTY,Defect confirmed on bench test.
+QA000328,770000021446,84357148,2026-10-24,2026-11-01,FAULTY,"Internal failure confirmed, root cause wear."
+QA000329,770000021316,85728723,2026-10-23,2026-11-04,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000330,770000021426,73620776,2026-10-29,2026-11-06,FAULTY,"Internal failure confirmed, root cause wear."
+QA000331,770000021175,84357148,2026-10-20,2026-11-07,FAULTY,"Internal failure confirmed, root cause wear."
+QA000332,770000021477,75127945R,2026-10-25,2026-11-08,NO_FAULT_FOUND,No fault found: part tested within specification.
+QA000333,770000021507,61836550,2026-10-30,2026-11-09,FAULTY,"Internal failure confirmed, root cause wear."
+QA000334,770000021553,55937210,2026-10-28,2026-11-11,FAULTY,"Defect confirmed, dust contamination found inside part."
+QA000335,770000021415,55937210,2026-10-29,2026-11-13,FAULTY,"Internal failure confirmed, root cause wear."
+QA000336,770000021661,50327882,2026-11-09,2026-11-16,FAULTY,Defect confirmed on bench test.
+QA000337,770000021587,85728723,2026-11-04,2026-11-30,FAULTY,Defect confirmed on bench test.

@@ -1,0 +1,27 @@
+procedure_id,procedure_title,fault_code,controller_platform_scope,step_number,instruction,special_tool,estimated_minutes
+GP-0201,Car door not closed within monitored time,2104-7,C40,1,Read fault memory and door cycle counters with the service tool.,Service tool,10
+GP-0201,Car door not closed within monitored time,2104-7,C40,2,"Check door operator firmware version. If lower than 3.2, install 3.2 and run the door learn cycle before replacing any component.",Service tool,30
+GP-0201,Car door not closed within monitored time,2104-7,C40,3,Inspect door sill and tracks for debris.,,10
+GP-0201,Car door not closed within monitored time,2104-7,C40,4,Measure door belt tension and check pulleys for noise.,Belt tension gauge,20
+GP-0201,Car door not closed within monitored time,2104-7,C40,5,Check light curtain alignment with the curtain test mode before replacing it.,Service tool,15
+GP-0201,Car door not closed within monitored time,2104-7,C40,6,Replace only the component identified by the tests and clear fault codes.,,30
+GP-0202,Machine brake not releasing as commanded,3305-7,C20,1,Read fault memory and brake monitoring timings with the service tool.,Service tool,10
+GP-0202,Machine brake not releasing as commanded,3305-7,C20,2,Run the brake release test and compare commanded and monitored release.,Service tool,10
+GP-0202,Machine brake not releasing as commanded,3305-7,C20,3,Inspect brake connector and coil resistance.,Multimeter,10
+GP-0202,Machine brake not releasing as commanded,3305-7,C20,4,"If the brake does not lift fully, replace the brake actuator and shims.",,60
+GP-0202,Machine brake not releasing as commanded,3305-7,C20,5,Adjust air gap and run the brake torque test.,Feeler gauge,15
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,1,Read fault memory and heatsink temperature log with the service tool.,Service tool,10
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,2,Check inverter cooling fan operation and filter mat condition.,,20
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,3,"If air flow is low, replace fan and filter mat.",,30
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,4,Run the inverter temperature rise test at rated load.,Test weights,30
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,5,Check thermistor value against a reference thermometer before replacing the thermistor board.,Reference thermometer,20
+GP-0203,Drive inverter heatsink temperature too high,4201-0,C60,6,"If the rise test fails with correct air flow, replace the drive inverter.",,180
+GP-0204,Traction motor winding temperature too high,4105-0,ALL,1,Check traffic profile and motor starts per hour.,Service tool,10
+GP-0204,Traction motor winding temperature too high,4105-0,ALL,2,Inspect and clean motor and drive ventilation.,Compressed air,30
+GP-0204,Traction motor winding temperature too high,4105-0,ALL,3,Check motor fan thermal switch operation.,,30
+GP-0204,Traction motor winding temperature too high,4105-0,ALL,4,Contact technical support if the fault persists.,,5
+GP-0205,Car stopping outside levelling zone,1520-2,ALL,1,Read levelling error log per floor with the service tool.,Service tool,10
+GP-0205,Car stopping outside levelling zone,1520-2,ALL,2,Check position tape and sensor alignment.,,15
+GP-0205,Car stopping outside levelling zone,1520-2,ALL,3,Perform a floor-table relearn.,Service tool,45
+GP-0205,Car stopping outside levelling zone,1520-2,ALL,4,"If values are implausible after relearn, replace the car position sensor.",,30
+GP-0205,Car stopping outside levelling zone,1520-2,ALL,5,Replace hoist ropes only if rope elongation measurement confirms the limit is exceeded.,Rope gauge,120

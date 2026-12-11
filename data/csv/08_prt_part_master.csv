@@ -1,0 +1,43 @@
+part_number,part_description,part_family_code,part_family_name,component_code,unit_price_eur,refurbished_available
+68732048,Main controller board,220,Electronic control boards,12011MC,1450,true
+57123316,Door operator controller,220,Electronic control boards,11011DO,1250,true
+73496156,Drive inverter,310,Drive components,10011IV,1950,true
+50240447,Light curtain pair,210,Sensors and safety devices,11031LC,410,false
+51861116,Light curtain cable set,510,Electrical components,11031LC,65,false
+82962432,Door drive belt and pulley set,330,Door components,11021DB,780,false
+53316960,Door belt clamp kit,350,"Seals, clips and small kits",11021DB,24,false
+71540967,Door belt tensioner clip set,350,"Seals, clips and small kits",11021DB,18,false
+86110241,Car door hanger roller set,330,Door components,11022HR,160,false
+50892241,Landing door hanger roller set,330,Door components,11042LR,140,false
+81053435,Landing door interlock,210,Sensors and safety devices,11041LI,210,false
+61408151,Door panel stainless,330,Door components,11043DP,520,false
+49516291,Brake actuator,320,Brake components,10041BA,640,false
+52767821,Brake air-gap shim kit,350,"Seals, clips and small kits",10041BA,15,false
+76101469,Brake lining set,320,Brake components,10042BL,1320,false
+75063058,Brake lining fixing kit,350,"Seals, clips and small kits",10042BL,48,false
+51687918,Brake cleaner 1 L,700,Lubricants and consumables,10042BL,32,false
+63150620,Brake monitoring switch,210,Sensors and safety devices,10043BM,95,false
+53087647,Inverter cooling fan,340,Filters and fans,10051CF,68,false
+83980155,Inverter filter mat,340,Filters and fans,10051CF,16,false
+75489000,Inverter thermal paste kit,350,"Seals, clips and small kits",10011IV,22,false
+50966838,Heatsink thermistor board,220,Electronic control boards,10012TS,520,true
+84946955,Thermistor board connector seal,350,"Seals, clips and small kits",10012TS,28,false
+55308208,Motor fan thermal switch,410,Motor components,10022MF,230,false
+61981313,Motor fan connector seal,350,"Seals, clips and small kits",10022MF,6,false
+89320588,Motor fan filter,340,Filters and fans,10022MF,145,false
+89106330,Car position sensor,210,Sensors and safety devices,14011PS,240,false
+86124259,Hoist rope set,420,Suspension and guiding,14021HR,2900,false
+51151491,Rope termination kit,350,"Seals, clips and small kits",14021HR,65,false
+85728723,Cabinet cooling fan,360,Cooling components,12021CF,85,false
+86295019,Cabinet filter mat,350,"Seals, clips and small kits",12021CF,9,false
+73620776,Safety relay,210,Sensors and safety devices,13011SR,95,false
+50327882,Load weighing device,210,Sensors and safety devices,14041LW,160,false
+61836550,Emergency battery pack 12 V,510,Electrical components,12031UP,260,false
+50126110,Car operating panel button board,220,Electronic control boards,15011CP,520,true
+84357148,Guide shoe liner set,420,Suspension and guiding,14031GS,120,false
+55937210,Hall call button,510,Electrical components,15021HB,75,false
+66435350,Car LED lighting panel,610,Car interior components,16011LP,140,false
+75127945,Car ventilation fan,610,Car interior components,16021VF,190,true
+56680794,Guide rail lubricant 5 L,700,Lubricants and consumables,14031GS,32,false
+83284815,Governor rope,420,Suspension and guiding,13021OG,310,false
+54904903,Motor encoder cable,510,Electrical components,10021TM,110,false

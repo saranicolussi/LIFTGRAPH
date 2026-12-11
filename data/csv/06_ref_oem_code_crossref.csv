@@ -1,0 +1,40 @@
+controller_platform,oem_error_code,supplier_code_hex,supplier_code_decimal,fault_code,failure_description
+C20,2481,930E,37646,1305-1,Safety circuit voltage too low
+C20,2935,67EE,26606,1520-2,Car stopping outside levelling zone
+C20,2754,22BD,8893,1610-18,Emergency battery voltage low
+C20,2684,9673,38515,2104-7,Car door not closed within monitored time
+C20,2695,ABE4,44004,2111-2,Light curtain signal erratic
+C20,2285,82E6,33510,2120-31,Door reopened by obstruction
+C20,2199,7B0A,31498,2130-7,Landing door interlock not engaging
+C20,2305,A30D,41741,3305-7,Machine brake not releasing as commanded
+C20,2798,CABC,51900,3306-17,Brake release slower than expected
+C20,2673,F009,61449,4105-0,Traction motor winding temperature too high
+C20,2292,2E39,11833,4110-0,Controller cabinet temperature too high
+C20,2415,8EBF,36543,4201-0,Drive inverter heatsink temperature too high
+C20,2205,59B6,22966,4202-31,Mains phase imbalance detected
+C40,3644,23DE,9182,1305-1,Safety circuit voltage too low
+C40,3418,24F4,9460,1520-2,Car stopping outside levelling zone
+C40,3608,1A09,6665,1610-18,Emergency battery voltage low
+C40,3104,4E7D,20093,2104-7,Car door not closed within monitored time
+C40,3310,7BF4,31732,2111-2,Light curtain signal erratic
+C40,3161,FEEA,65258,2120-31,Door reopened by obstruction
+C40,3537,D3BA,54202,2130-7,Landing door interlock not engaging
+C40,3660,3A3A,14906,3305-7,Machine brake not releasing as commanded
+C40,3677,36E8,14056,3306-17,Brake release slower than expected
+C40,3164,6790,26512,4105-0,Traction motor winding temperature too high
+C40,3796,BB10,47888,4110-0,Controller cabinet temperature too high
+C40,3829,D1D3,53715,4201-0,Drive inverter heatsink temperature too high
+C40,3733,8D2C,36140,4202-31,Mains phase imbalance detected
+C60,6913,69A5,27045,1305-1,Safety circuit voltage too low
+C60,6418,D7A2,55202,1520-2,Car stopping outside levelling zone
+C60,6406,6712,26386,1610-18,Emergency battery voltage low
+C60,6104,5CDD,23773,2104-7,Car door not closed within monitored time
+C60,6470,6051,24657,2111-2,Light curtain signal erratic
+C60,6699,F01F,61471,2120-31,Door reopened by obstruction
+C60,6284,A828,43048,2130-7,Landing door interlock not engaging
+C60,6895,9EDE,40670,3305-7,Machine brake not releasing as commanded
+C60,6576,DA02,55810,3306-17,Brake release slower than expected
+C60,6421,A2B1,41649,4105-0,Traction motor winding temperature too high
+C60,6354,C1FE,49662,4110-0,Controller cabinet temperature too high
+C60,6231,C2F1,49905,4201-0,Drive inverter heatsink temperature too high
+C60,6564,E17F,57727,4202-31,Mains phase imbalance detected

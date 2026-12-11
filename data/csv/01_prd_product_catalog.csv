@@ -1,0 +1,9 @@
+brand_code,brand_name,series_code,series_name,model_code,model_name,config_code,config_description,controller_platform,controller_platform_description,rated_load_kg,rated_speed_mps,drive_type,door_type
+ELV,Elvara,UR,Urbano series,UR630,Urbano 630,510063001,"Urbano 630 630 kg 1.0 m/s mrl gearless, side 2 panel doors",C40,C40 microprocessor controller for MRL gearless,630,1.0,MRL_GEARLESS,SIDE_2_PANEL
+ELV,Elvara,UR,Urbano series,UR800,Urbano 800,510080001,"Urbano 800 800 kg 1.6 m/s mrl gearless, centre 2 panel doors",C40,C40 microprocessor controller for MRL gearless,800,1.6,MRL_GEARLESS,CENTRE_2_PANEL
+ELV,Elvara,UR,Urbano series,UR1600,Urbano 1600,510160001,"Urbano 1600 1600 kg 2.5 m/s gearless traction, centre 4 panel doors",C60,C60 high-rise controller with regenerative drive,1600,2.5,GEARLESS_TRACTION,CENTRE_4_PANEL
+ELV,Elvara,CL,Classica series,CL450,Classica 450,510045001,"Classica 450 450 kg 1.0 m/s geared traction, side 2 panel doors",C20,C20 relay-hybrid controller for geared traction,450,1.0,GEARED_TRACTION,SIDE_2_PANEL
+STR,Stratlift,FX,Flexa series,FX630,Flexa 630,520063001,"Flexa 630 630 kg 1.0 m/s mrl gearless, side 2 panel doors",C40,C40 microprocessor controller for MRL gearless,630,1.0,MRL_GEARLESS,SIDE_2_PANEL
+STR,Stratlift,FX,Flexa series,FX1000,Flexa 1000,520100001,"Flexa 1000 1000 kg 1.6 m/s mrl gearless, centre 2 panel doors",C40,C40 microprocessor controller for MRL gearless,1000,1.6,MRL_GEARLESS,CENTRE_2_PANEL
+STR,Stratlift,FX,Flexa series,FX2000,Flexa 2000 Bed,520200001,"Flexa 2000 Bed 2000 kg 2.0 m/s gearless traction, side 3 panel doors",C60,C60 high-rise controller with regenerative drive,2000,2.0,GEARLESS_TRACTION,SIDE_3_PANEL
+STR,Stratlift,TD,Tradia series,TD450,Tradia 450,520045001,"Tradia 450 450 kg 1.0 m/s geared traction, side 2 panel doors",C20,C20 relay-hybrid controller for geared traction,450,1.0,GEARED_TRACTION,SIDE_2_PANEL

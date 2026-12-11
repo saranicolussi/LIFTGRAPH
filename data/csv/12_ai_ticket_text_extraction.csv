@@ -1,0 +1,663 @@
+ticket_number,failure_code,fault_code,oem_error_code,symptom,failure_mode,failure_mode_category,repair_solution_code,causal_part_number,system_name,extraction_confidence
+770000000037,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.79
+770000000050,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.8
+770000000090,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.97
+770000000106,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.91
+770000000132,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.79
+770000000186,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.93
+770000000211,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.95
+770000000253,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.81
+770000000266,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.97
+770000000295,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.97
+770000000325,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.87
+770000000337,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.94
+770000000357,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.79
+770000000380,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.79
+770000000427,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.98
+770000000436,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.82
+770000000452,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.95
+770000000494,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.85
+770000000503,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.93
+770000000539,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.79
+770000000589,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.92
+770000000634,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.94
+770000000648,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.97
+770000000696,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.96
+770000000731,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.96
+770000000740,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.88
+770000000780,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.86
+770000000798,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.81
+770000000858,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.83
+770000000877,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.85
+770000000909,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.94
+770000000951,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.85
+770000001001,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.81
+770000001013,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.84
+770000001025,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.98
+770000001070,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.91
+770000001105,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.87
+770000001136,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.95
+770000001152,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.79
+770000001199,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.9
+770000001256,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.96
+770000001292,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.98
+770000001325,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.88
+770000001339,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.82
+770000001349,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.8
+770000001375,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.8
+770000001435,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000001493,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.81
+770000001539,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.89
+770000001580,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.86
+770000001596,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.87
+770000001646,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.96
+770000001681,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.95
+770000001700,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.82
+770000001754,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.88
+770000001761,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.96
+770000001774,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.85
+770000001787,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.92
+770000001796,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.9
+770000001821,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.84
+770000001851,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.94
+770000001901,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.98
+770000001914,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.96
+770000001942,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.82
+770000001967,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.91
+770000001985,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.78
+770000002009,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.97
+770000002036,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.94
+770000002050,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.89
+770000002096,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.82
+770000002122,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000002178,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.93
+770000002187,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.83
+770000002220,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.93
+770000002246,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.83
+770000002296,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.84
+770000002351,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.82
+770000002384,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.96
+770000002441,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.85
+770000002455,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.93
+770000002465,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.94
+770000002511,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.92
+770000002550,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.81
+770000002578,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.95
+770000002634,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.94
+770000002694,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.79
+770000002743,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.96
+770000002769,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.8
+770000002823,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.86
+770000002858,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.95
+770000002866,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.87
+770000002893,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.8
+770000002937,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.8
+770000002960,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.9
+770000002971,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.93
+770000003005,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.97
+770000003062,13013011SR2101,,6913,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.79
+770000003109,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.84
+770000003152,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.97
+770000003169,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.8
+770000003217,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.96
+770000003262,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.97
+770000003276,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.9
+770000003318,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.84
+770000003375,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.88
+770000003409,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.85
+770000003431,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.97
+770000003479,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.94
+770000003488,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.98
+770000003523,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.87
+770000003534,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.95
+770000003593,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.8
+770000003603,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.96
+770000003627,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.89
+770000003671,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.8
+770000003716,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.86
+770000003745,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.97
+770000003764,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.81
+770000003781,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.83
+770000003816,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.83
+770000003866,14014011PS5301,,6418,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.96
+770000003890,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.93
+770000003912,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.94
+770000003959,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.78
+770000003974,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.87
+770000004007,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.82
+770000004033,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.88
+770000004058,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.95
+770000004118,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.81
+770000004168,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.86
+770000004200,14014011PS2201,,6418,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.91
+770000004253,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.86
+770000004310,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.8
+770000004356,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.82
+770000004365,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.89
+770000004409,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.8
+770000004430,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.93
+770000004488,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.9
+770000004540,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.85
+770000004582,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.88
+770000004624,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.97
+770000004631,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.8
+770000004681,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.95
+770000004693,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.89
+770000004753,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.91
+770000004799,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.84
+770000004854,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.78
+770000004890,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.95
+770000004936,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.87
+770000004945,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.9
+770000004990,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.87
+770000005037,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.96
+770000005092,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.96
+770000005119,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.88
+770000005129,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.96
+770000005186,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.92
+770000005204,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.87
+770000005257,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.89
+770000005282,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.8
+770000005304,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.9
+770000005345,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.93
+770000005352,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.84
+770000005383,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.79
+770000005416,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.85
+770000005462,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.94
+770000005513,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.9
+770000005550,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.91
+770000005559,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.89
+770000005601,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.95
+770000005651,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.97
+770000005705,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.9
+770000005742,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000005787,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.98
+770000005840,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.83
+770000005869,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.87
+770000005900,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.85
+770000005957,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.97
+770000005998,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.88
+770000006005,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.97
+770000006012,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.82
+770000006025,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.89
+770000006054,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.96
+770000006106,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.88
+770000006138,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.82
+770000006151,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.89
+770000006196,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.92
+770000006235,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.88
+770000006252,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.97
+770000006259,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.96
+770000006307,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.84
+770000006363,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.94
+770000006379,10010022MF5201,4105-0,,Motor overheating,Stuck or seized,Mechanical,DRV-FAN,55308208,Drive and traction machine,0.89
+770000006397,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.88
+770000006439,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.9
+770000006469,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.92
+770000006510,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.96
+770000006523,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.8
+770000006558,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.85
+770000006581,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.93
+770000006615,10010022MF3101,4105-0,,Motor overheating,Dust and debris build-up,Contamination,DRV-CLN,55308208,Drive and traction machine,0.88
+770000006629,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.85
+770000006686,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.86
+770000006709,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.91
+770000006755,14014011PS5301,,6418,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.94
+770000006766,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.9
+770000006797,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.79
+770000006810,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.98
+770000006865,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.92
+770000006876,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.8
+770000006899,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.97
+770000006921,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.93
+770000006952,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.96
+770000006989,14014011PS2201,,6418,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.81
+770000007015,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.79
+770000007059,10010022MF5201,4105-0,,Motor overheating,Stuck or seized,Mechanical,DRV-FAN,55308208,Drive and traction machine,0.85
+770000007096,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.96
+770000007124,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.87
+770000007179,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.85
+770000007199,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.97
+770000007217,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.79
+770000007225,14014021HR7201,,6418,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.85
+770000007282,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.79
+770000007319,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.82
+770000007351,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.96
+770000007400,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.88
+770000007442,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.92
+770000007463,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.88
+770000007520,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.8
+770000007533,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.93
+770000007565,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.96
+770000007607,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.85
+770000007651,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.88
+770000007672,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000007679,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.96
+770000007703,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.84
+770000007757,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.89
+770000007798,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.89
+770000007845,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.87
+770000007866,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.85
+770000007903,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.87
+770000007915,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.81
+770000007967,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.9
+770000007977,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.92
+770000008014,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.9
+770000008033,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.78
+770000008065,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.8
+770000008124,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.87
+770000008155,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.86
+770000008165,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.9
+770000008196,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.97
+770000008223,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.78
+770000008255,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.87
+770000008295,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.87
+770000008309,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000008352,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000008393,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.82
+770000008420,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.85
+770000008431,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.81
+770000008446,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.96
+770000008466,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.89
+770000008475,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.86
+770000008484,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.92
+770000008537,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.96
+770000008549,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.93
+770000008561,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.89
+770000008575,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.89
+770000008588,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.96
+770000008602,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.85
+770000008630,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.88
+770000008675,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.97
+770000008696,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.96
+770000008732,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.89
+770000008770,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.82
+770000008829,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.95
+770000008887,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.79
+770000008901,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.85
+770000008920,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000008930,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.92
+770000008988,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.8
+770000009037,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.96
+770000009084,14014011PS2201,,6418,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.91
+770000009118,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.98
+770000009136,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.89
+770000009159,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.85
+770000009193,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.94
+770000009246,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.92
+770000009276,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.9
+770000009305,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.84
+770000009345,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.93
+770000009380,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.9
+770000009414,14014021HR7201,,6418,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.89
+770000009466,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.82
+770000009511,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.83
+770000009534,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.8
+770000009561,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.96
+770000009573,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000009614,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.78
+770000009659,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.81
+770000009681,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.85
+770000009691,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.98
+770000009702,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.89
+770000009749,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000009774,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.9
+770000009821,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.92
+770000009833,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.92
+770000009866,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.96
+770000009922,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.93
+770000009959,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.83
+770000009978,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.94
+770000009999,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.87
+770000010051,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.92
+770000010094,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.93
+770000010109,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.93
+770000010126,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.83
+770000010164,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.96
+770000010219,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000010279,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.88
+770000010329,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.9
+770000010345,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.88
+770000010370,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.89
+770000010409,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.85
+770000010469,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.91
+770000010476,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.88
+770000010530,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.91
+770000010578,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.82
+770000010594,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.92
+770000010604,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.95
+770000010649,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000010658,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.96
+770000010670,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.92
+770000010719,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.81
+770000010729,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.93
+770000010778,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000010821,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.81
+770000010854,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.95
+770000010875,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.86
+770000010901,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.8
+770000010919,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000010961,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.89
+770000010997,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.88
+770000011035,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.81
+770000011070,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.89
+770000011099,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.86
+770000011125,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.84
+770000011179,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.84
+770000011236,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.78
+770000011280,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.84
+770000011340,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.91
+770000011384,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.95
+770000011425,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.91
+770000011470,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.81
+770000011507,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.98
+770000011520,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.88
+770000011577,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000011585,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.81
+770000011601,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.88
+770000011628,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.78
+770000011665,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000011695,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.96
+770000011717,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.82
+770000011742,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.81
+770000011779,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.97
+770000011802,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.83
+770000011841,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.95
+770000011898,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.96
+770000011933,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.98
+770000011941,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.8
+770000011961,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.9
+770000012003,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000012042,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.9
+770000012073,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.79
+770000012129,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.85
+770000012144,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.84
+770000012157,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.89
+770000012205,13013011SR2101,,6913,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.86
+770000012255,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.88
+770000012294,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.82
+770000012354,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.9
+770000012367,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.82
+770000012416,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.87
+770000012430,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.88
+770000012455,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.82
+770000012490,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.81
+770000012520,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.93
+770000012556,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.92
+770000012577,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.9
+770000012584,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.81
+770000012613,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.84
+770000012647,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.84
+770000012671,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.93
+770000012719,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.81
+770000012768,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.95
+770000012788,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.84
+770000012804,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.83
+770000012854,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.93
+770000012908,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.91
+770000012957,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.91
+770000012977,14014011PS5301,,6418,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.82
+770000013030,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.9
+770000013068,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.88
+770000013078,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.91
+770000013096,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.96
+770000013108,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000013120,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.94
+770000013161,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.78
+770000013214,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.8
+770000013232,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.92
+770000013275,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.95
+770000013308,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.95
+770000013329,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.91
+770000013385,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.96
+770000013430,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.9
+770000013482,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.78
+770000013524,13013011SR2101,,6913,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.92
+770000013546,10010022MF5201,4105-0,,Motor overheating,Stuck or seized,Mechanical,DRV-FAN,55308208,Drive and traction machine,0.85
+770000013564,13013011SR2101,,6913,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.97
+770000013572,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.8
+770000013587,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.78
+770000013612,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000013644,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.89
+770000013681,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.88
+770000013720,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.79
+770000013749,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.96
+770000013803,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.92
+770000013826,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.84
+770000013840,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.84
+770000013880,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.91
+770000013923,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.92
+770000013973,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.94
+770000014017,10010022MF3101,4105-0,,Motor overheating,Dust and debris build-up,Contamination,DRV-CLN,55308208,Drive and traction machine,0.93
+770000014054,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.95
+770000014107,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.79
+770000014115,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.89
+770000014156,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.93
+770000014181,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.96
+770000014230,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.89
+770000014283,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.9
+770000014338,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.79
+770000014377,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.93
+770000014405,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.86
+770000014436,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.79
+770000014450,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.91
+770000014464,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.96
+770000014499,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.87
+770000014530,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.91
+770000014573,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.8
+770000014590,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.91
+770000014643,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.91
+770000014658,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.98
+770000014709,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.84
+770000014739,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.8
+770000014775,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.98
+770000014811,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.94
+770000014871,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.81
+770000014916,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000014972,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.83
+770000015019,10010022MF5201,4105-0,,Motor overheating,Stuck or seized,Mechanical,DRV-FAN,55308208,Drive and traction machine,0.84
+770000015045,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.85
+770000015102,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.9
+770000015143,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.92
+770000015189,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.84
+770000015205,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.97
+770000015256,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.87
+770000015306,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.95
+770000015343,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.87
+770000015351,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000015393,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.94
+770000015418,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.85
+770000015434,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.88
+770000015461,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.78
+770000015471,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.84
+770000015525,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.78
+770000015533,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW31,57123316,Door system,0.85
+770000015592,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.82
+770000015614,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.86
+770000015648,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.92
+770000015708,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.86
+770000015768,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.92
+770000015814,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.94
+770000015855,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.84
+770000015868,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.9
+770000015913,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.79
+770000015960,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.95
+770000015970,14014021HR7201,,6418,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.85
+770000016003,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.93
+770000016010,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.95
+770000016031,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.78
+770000016091,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.78
+770000016137,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.96
+770000016154,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.9
+770000016210,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.91
+770000016264,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.94
+770000016274,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.93
+770000016317,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.84
+770000016337,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.92
+770000016352,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.82
+770000016379,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.82
+770000016424,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.91
+770000016468,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.79
+770000016478,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.87
+770000016509,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.83
+770000016555,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.83
+770000016597,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.81
+770000016622,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.84
+770000016630,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.79
+770000016639,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.9
+770000016689,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.92
+770000016748,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.79
+770000016797,14014011PS5301,1520-2,,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.81
+770000016820,10010022MF3101,4105-0,,Motor overheating,Dust and debris build-up,Contamination,DRV-CLN,55308208,Drive and traction machine,0.95
+770000016831,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000016860,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.93
+770000016908,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.82
+770000016915,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000016935,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.93
+770000016951,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.9
+770000017003,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.91
+770000017036,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.94
+770000017053,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.94
+770000017091,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.78
+770000017108,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.93
+770000017165,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.87
+770000017212,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.93
+770000017239,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.89
+770000017292,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.87
+770000017332,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.95
+770000017370,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.9
+770000017428,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.93
+770000017439,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.97
+770000017477,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.79
+770000017507,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.89
+770000017522,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.88
+770000017568,14014011PS5301,,6418,"Car stops out of level, trip hazard",Out of adjustment,Mechanical,LVL-CAL,89106330,Car and hoistway,0.79
+770000017608,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.94
+770000017640,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.88
+770000017671,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.81
+770000017722,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.94
+770000017754,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.86
+770000017790,10010012TS2201,,6231,"Lift stops in peak hours, drive overheating",Sensor signal drift,Electrical,INV-THS,50966838,Drive and traction machine,0.98
+770000017825,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000017882,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.96
+770000017935,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.91
+770000017971,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.95
+770000018001,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.85
+770000018054,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.87
+770000018082,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.8
+770000018130,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.85
+770000018158,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000018178,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.82
+770000018229,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.79
+770000018283,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000018303,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.91
+770000018333,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000018342,11011031LC2201,2104-7,,"Elevator out of service, door does not close",Sensor signal drift,Electrical,DOOR-LC,50240447,Door system,0.8
+770000018364,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.84
+770000018385,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.95
+770000018437,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.86
+770000018455,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.82
+770000018466,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.79
+770000018481,10010041BA5301,3305-7,,"Lift does not start, brake fault",Out of adjustment,Mechanical,BRK-ADJ,49516291,Drive and traction machine,0.83
+770000018489,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.88
+770000018504,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.83
+770000018519,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.87
+770000018553,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.9
+770000018595,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.91
+770000018646,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.79
+770000018678,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.85
+770000018694,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.84
+770000018728,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.91
+770000018786,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.9
+770000018810,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.97
+770000018851,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.91
+770000018904,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.84
+770000018912,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.85
+770000018922,14014011PS2201,1520-2,,"Car stops out of level, trip hazard",Sensor signal drift,Electrical,LVL-SNS,89106330,Car and hoistway,0.95
+770000018969,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.91
+770000018991,11011021DB7101,2104-7,,"Elevator out of service, door does not close",Wear,Mechanical,DOOR-BELT,82962432,Door system,0.86
+770000019009,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.94
+770000019057,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.97
+770000019069,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.8
+770000019123,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.94
+770000019139,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.85
+770000019165,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.97
+770000019178,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.87
+770000019215,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.86
+770000019260,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.92
+770000019297,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.97
+770000019329,10010041BA5201,3305-7,,"Lift does not start, brake fault",Stuck or seized,Mechanical,BRK-ACT,49516291,Drive and traction machine,0.86
+770000019339,10010051CF3101,,6231,"Lift stops in peak hours, drive overheating",Dust and debris build-up,Contamination,INV-FAN,53087647,Drive and traction machine,0.83
+770000019359,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.95
+770000019370,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.89
+770000019417,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.92
+770000019468,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.92
+770000019508,11011042LR7101,,,Noisy landing door,Wear,Mechanical,BG-ROLL,50892241,Door system,0.83
+770000019536,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.81
+770000019575,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.92
+770000019600,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.95
+770000019644,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.81
+770000019653,14014021HR7201,1520-2,,"Car stops out of level, trip hazard",Rope elongation,Mechanical,LVL-RPL,86124259,Car and hoistway,0.81
+770000019672,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.8
+770000019729,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.96
+770000019789,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.82
+770000019797,10010042BL7101,3305-7,,"Lift does not start, brake fault",Wear,Mechanical,BRK-LIN,76101469,Drive and traction machine,0.91
+770000019832,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.91
+770000019871,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.87
+770000019925,10010011IV7101,,6231,"Lift stops in peak hours, drive overheating",Wear,Mechanical,INV-UNIT,73496156,Drive and traction machine,0.91
+770000019969,11011011DO4101,2104-7,,"Elevator out of service, door does not close",Firmware calibration issue,Software,DOOR-FW32,57123316,Door system,0.95
+770000020029,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.85
+770000020061,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.83
+770000020080,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.88
+770000020105,15015011CP2101,5310-3,,Car button stuck,Electrical failure,Electrical,BG-COP,50126110,Signalling and fixtures,0.91
+770000020112,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.8
+770000020144,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.82
+770000020184,16016011LP2101,,,Car light failure,Electrical failure,Electrical,BG-LIGHT,66435350,Car comfort,0.95
+770000020240,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.86
+770000020272,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.95
+770000020319,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.85
+770000020326,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.83
+770000020386,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.89
+770000020408,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.78
+770000020461,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.98
+770000020519,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.88
+770000020555,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.98
+770000020584,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.79
+770000020625,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.92
+770000020680,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.78
+770000020730,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.83
+770000020777,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.88
+770000020831,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.82
+770000020864,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.95
+770000020912,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.89
+770000020937,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.86
+770000020955,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.81
+770000021008,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.96
+770000021018,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.81
+770000021048,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.89
+770000021069,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.96
+770000021117,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.89
+770000021175,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.89
+770000021191,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.8
+770000021245,12012021CF5201,,6354,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.87
+770000021266,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.84
+770000021316,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.8
+770000021357,11011043DP6101,,,Door panel damaged,Impact damage,Mechanical,BG-PANEL,61408151,Door system,0.8
+770000021415,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.83
+770000021426,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.82
+770000021446,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.93
+770000021477,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.95
+770000021507,12012031UP2101,,6406,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.82
+770000021553,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.96
+770000021587,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.81
+770000021616,12012031UP2101,1610-18,,Emergency battery low,Electrical failure,Electrical,BG-BATT,61836550,Controller and electronics,0.86
+770000021661,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.87
+770000021698,14014041LW2201,5201-2,,False overload,Sensor signal drift,Electrical,BG-LOAD,50327882,Car and hoistway,0.93
+770000021728,11011041LI7101,2130-7,,Lift will not leave floor,Wear,Mechanical,BG-INTLK,81053435,Door system,0.95
+770000021757,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.81
+770000021800,16016021VF5101,,,Car fan failure,Mechanical failure,Mechanical,BG-VENT,75127945,Car comfort,0.86
+770000021852,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.8
+770000021860,12012021CF5201,4110-0,,Cabinet over-temperature,Stuck or seized,Mechanical,BG-CABFAN,85728723,Controller and electronics,0.8
+770000021895,13013011SR2101,1305-1,,Random stops,Electrical failure,Electrical,BG-RELAY,73620776,Safety system,0.89
+770000021940,14014031GS7101,,,Noisy ride,Wear,Mechanical,BG-GUIDE,84357148,Car and hoistway,0.84
+770000021994,15015021HB2101,,,Landing call not registered,Electrical failure,Electrical,BG-HALL,55937210,Signalling and fixtures,0.78
