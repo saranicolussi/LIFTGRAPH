@@ -1,0 +1,128 @@
+Inferred labels over the whole graph
+  [OK] tickets: 662
+  [OK] ineffective: 118
+  [OK] unnecessary: 57
+  [OK] confirmed: 408
+
+S1 door close timeout  ·  ELVU0630GLBS77703  ·  2104-7
+  [OK] KBQ-01 repairs / ineffective / success % / NFF per solution
+  [OK] KBQ-02 not to try: ['DOOR-FW31', 'DOOR-LC']
+  [OK] KBQ-03 evidence: 56 tickets, 36 units, 53 confirmed
+
+S2 brake not releasing  ·  ELVC0450TLBS81831  ·  3305-7
+  [OK] KBQ-01 repairs / ineffective / success % / NFF per solution
+  [OK] KBQ-02 not to try: ['BRK-ADJ', 'BRK-LIN']
+  [OK] KBQ-03 evidence: 45 tickets, 30 units, 42 confirmed
+
+S3 inverter overheating (proprietary codes)  ·  ELVU1600GLAP82753  ·  4201-0
+  [OK] KBQ-01 repairs / ineffective / success % / NFF per solution
+  [OK] KBQ-02 not to try: ['INV-THS']
+  [OK] KBQ-03 evidence: 30 tickets, 22 units, 30 confirmed
+
+S4 motor overheating (weak evidence)  ·  ELVU0800GLAN85796  ·  4105-0
+  [OK] KBQ-01 repairs / ineffective / success % / NFF per solution
+  [OK] KBQ-02 not to try: []
+  [OK] KBQ-03 evidence: 4 tickets, 3 units, 2 confirmed
+
+S5 levelling error (Stratlift)  ·  STRF0630GLAS77522  ·  1520-2
+  [OK] KBQ-01 repairs / ineffective / success % / NFF per solution
+  [OK] KBQ-02 not to try: ['LVL-CAL']
+  [OK] KBQ-03 evidence: 28 tickets, 18 units, 27 confirmed
+
+ALL CHECKS PASSED
+
+1. Which elevators need attention now? (open cases, no ticket yet)
+   [fleet_open_cases]
+  equipmentId        unitTag    model         building     faultCode  description                                   alarmClass  faultDays  lastSeen  
+  -----------------  ---------  ------------  -----------  ---------  --------------------------------------------  ----------  ---------  ----------
+  ELVU1600GLAP82753  ULAP82753  Urbano 1600   OFFICE       4201-0     Drive inverter heatsink temperature too high  A           7          2026-11-26
+  ELVU0800GLAN85796  ULAN85796  Urbano 800    RESIDENTIAL  4105-0     Traction motor winding temperature too high   A           6          2026-11-28
+  ELVC0450TLBS81831  CLBS81831  Classica 450  RESIDENTIAL  3305-7     Machine brake not releasing as commanded      A           5          2026-11-27
+  ELVU0630GLBS77703  ULBS77703  Urbano 630    RETAIL       2104-7     Car door not closed within monitored time     A           4          2026-11-27
+  STRF0630GLAS77522  FLAS77522  Flexa 630     RETAIL       1520-2     Car stopping outside levelling zone           B           4          2026-11-22
+  ELVU0630GLAS69942  ULAS69942  Urbano 630    RESIDENTIAL  2111-2     Light curtain signal erratic                  B           4          2026-11-21
+  STRF0630GLAP11782  FLAP11782  Flexa 630     RESIDENTIAL  5201-2     Load weighing signal erratic                  B           4          2026-11-19
+  ELVC0450TLBS81831  CLBS81831  Classica 450  RESIDENTIAL  3306-17    Brake release slower than expected            B           3          2026-11-22
+
+2. What is happening on elevator ELVU0630GLBS77703? Remote monitoring + service tool, November 2026
+   [unit_status_now]
+  source             at                   faultCode  description                                detail                                             
+  -----------------  -------------------  ---------  -----------------------------------------  ---------------------------------------------------
+  remote monitoring  2026-11-02           3306-17    Brake release slower than expected         5 occurrences                                      
+  remote monitoring  2026-11-03           3306-17    Brake release slower than expected         4 occurrences                                      
+  remote monitoring  2026-11-14           2104-7     Car door not closed within monitored time  49 occurrences                                     
+  remote monitoring  2026-11-22           2104-7     Car door not closed within monitored time  45 occurrences                                     
+  remote monitoring  2026-11-25           2104-7     Car door not closed within monitored time  18 occurrences                                     
+  remote monitoring  2026-11-27           2104-7     Car door not closed within monitored time  43 occurrences                                     
+  service tool       2026-11-28T09:46:00  2104-7     Car door not closed within monitored time  Door operator firmware 3.0, raw code 2104.7, ACTIVE
+
+3. KBQ-01 · How was fault 2104-7 fixed on comparable elevators, and what holds?
+   [kbq01_how_fixed_on_comparable_units]
+  solution   solutionName                           costEur  repairs  effective  ineffective  partNoFaultFound  successPct
+  ---------  -------------------------------------  -------  -------  ---------  -----------  ----------------  ----------
+  DOOR-FW32  Door operator firmware update to v3.2  85       17       15         2            0                 88        
+  DOOR-BELT  Replace door drive belt and pulleys    1034     12       9          3            1                 75        
+  DOOR-FW31  Door operator firmware update to v3.1  85       12       3          9            0                 25        
+  DOOR-LC    Replace light curtain                  512      15       2          13           6                 13        
+
+4. KBQ-02 · Which repairs should NOT be tried?
+   [kbq02_repairs_not_to_try]
+  solution   solutionName                           repairs  ineffective  partNoFaultFound  failurePct
+  ---------  -------------------------------------  -------  -----------  ----------------  ----------
+  DOOR-LC    Replace light curtain                  15       13           6                 87        
+  DOOR-FW31  Door operator firmware update to v3.1  12       9            0                 75        
+
+5. KBQ-03 · How strong is the evidence?
+   [kbq03_strength_of_evidence]
+  repairs  units  confirmedByMonitoring  partsAnalysed  partNoFaultFound  firstCase   lastCase    evidenceLevel
+  -------  -----  ---------------------  -------------  ----------------  ----------  ----------  -------------
+  56       36     53                     13             7                 2023-05-30  2026-07-03  STRONG       
+
+6. Recommendation · cheapest fix that works (>= 5 cases, >= 70% success)
+   [recommend_repair]
+  solution   solutionName                           costEur  firmwareVersion  repairs  successPct
+  ---------  -------------------------------------  -------  ---------------  -------  ----------
+  DOOR-FW32  Door operator firmware update to v3.2  85       3.2              17       88        
+  DOOR-BELT  Replace door drive belt and pulleys    1034                      12       75        
+
+7. Guided procedure for 2104-7
+   [guided_procedure]
+  procedure                                  platformScope  step  instruction                                                   tool                minutes
+  -----------------------------------------  -------------  ----  ------------------------------------------------------------  ------------------  -------
+  Car door not closed within monitored time  C40            1     Read fault memory and door cycle counters with the service t  Service tool        10     
+  Car door not closed within monitored time  C40            2     Check door operator firmware version. If lower than 3.2, ins  Service tool        30     
+  Car door not closed within monitored time  C40            3     Inspect door sill and tracks for debris.                                          10     
+  Car door not closed within monitored time  C40            4     Measure door belt tension and check pulleys for noise.        Belt tension gauge  20     
+  Car door not closed within monitored time  C40            5     Check light curtain alignment with the curtain test mode bef  Service tool        15     
+  Car door not closed within monitored time  C40            6     Replace only the component identified by the tests and clear                      30     
+
+8. Proprietary code 6231 read on a C60 elevator: what does it mean?
+   [resolve_raw_code]
+  format                   faultCode  description                                   module          severity
+  -----------------------  ---------  --------------------------------------------  --------------  --------
+  proprietary code on C60  4201-0     Drive inverter heatsink temperature too high  Drive inverter  High    
+
+9. Weak evidence case: traction motor overheating 4105-0 on ELVU0800GLAN85796
+   [kbq03_strength_of_evidence]
+  repairs  units  confirmedByMonitoring  partsAnalysed  partNoFaultFound  firstCase   lastCase    evidenceLevel
+  -------  -----  ---------------------  -------------  ----------------  ----------  ----------  -------------
+  4        3      2                      1              0                 2024-07-15  2026-01-26  INSUFFICIENT 
+
+10. Parts most often replaced for nothing (no fault found)
+   [nff_parts]
+  partNumber  part                       faultCode  noFaultFound
+  ----------  -------------------------  ---------  ------------
+  50240447    Light curtain pair         2104-7     10          
+  50966838    Heatsink thermistor board  4201-0     8           
+  73496156    Drive inverter             4201-0     4           
+  53087647    Inverter cooling fan       4201-0     4           
+  50327882    Load weighing device       5201-2     4           
+  76101469    Brake lining set           3305-7     3           
+
+11. Early-warning codes before a brake failure 3305-7
+   [co_occurring_faults]
+  faultCode  description                         tickets  totalTickets
+  ---------  ----------------------------------  -------  ------------
+  3306-17    Brake release slower than expected  40       64          
+  2120-31    Door reopened by obstruction        23       64          
+  1610-18    Emergency battery voltage low       13       64          
