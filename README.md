@@ -51,7 +51,7 @@ Relate is used in four ways:
 Prerequisites: Python 3.9+.
 
 ```bash
-git clone https://github.com/<you>/liftgraph && cd liftgraph
+git clone https://github.com/saranicolussi/LIFTGRAPH && cd LIFTGRAPH
 pip install -r requirements.txt          # installs relate-db
 
 python -m liftgraph.build                # (optional) rebuild store/liftgraph.rl from data/csv, about a minute

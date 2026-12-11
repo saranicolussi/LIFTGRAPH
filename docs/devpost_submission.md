@@ -24,3 +24,6 @@ Real extracts instead of synthetic CSVs, the WebAssembly build for an in-browser
 
 **Built with:** Relate, Cypher, Python, MCP, Claude.
 **GitHub topics:** `relate`, `relate-neo4j-hackathon`.
+
+**Repo:** https://github.com/saranicolussi/LIFTGRAPH
+**Video:** <link YouTube>

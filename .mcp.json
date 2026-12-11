@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "liftgraph": {
+      "command": "relate",
+      "args": ["serve", "--mcp", "stdio", "--database", "store/liftgraph.rl", "--read-only"]
+    }
+  }
+}
